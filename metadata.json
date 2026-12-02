@@ -1,0 +1,8 @@
+{
+  "name": "LEDGERIQ — Intelligent Financial Operations & Accounting Management Platform",
+  "description": "Accounting. Automation. Intelligence. Enterprise financial operations platform with browser-based IndexedDB persistence, local PDF.js & SheetJS document intelligence, GST & reconciliation workflows, and ZIP backup/restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
